@@ -28,27 +28,41 @@
       }
     }
   },
-  posts: {
+  images: {
     1: {
       id: 1,
       body: "World's best boss",
       user_id: 1,
-      image_url: 'https://sample.com',
-      likes: [2],
+      image_url: 'https://sample.com'
     },
     2: {
       id: 2,
       body: "Beets are riping well this season",
       user_id: 2,
-      image_url: 'https://sample.com',
-      likes: [3, 4],
+      image_url: 'https://sample.com'
     },
     3: {
       id: 3,
       body: "I'm a facebook",
       user_id: 3,
-      image_url: 'https://sample.com',
-      likes: [1, 4],
+      image_url: 'https://sample.com'
+    }
+  },
+  likes: {
+    1: {
+      id: 1,
+      image_id: 1,
+      user_id: 2
+    },
+    2: {
+      id: 2,
+      image_id: 2,
+      user_id: 1
+    }, 
+    3: {
+      id: 3,
+      image_id: 1,
+      user_id: 4
     }
   },
   ui: {
