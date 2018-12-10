@@ -1,7 +1,7 @@
 ### Frontend Routs
 * `/signup`
 * `/login`
-* `/` - feed page if logged in
+* `/` - root page if logged in (redirects to signup or login if logged out)
 * `/users/:userId` - user profile
 * `/posts/new` - post create page
 * `/posts/:postId` - post show page
