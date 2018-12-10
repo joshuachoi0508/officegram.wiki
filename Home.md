@@ -1,1 +1,1 @@
-Welcome to the Instagram-Clone wiki!
+Welcome to the Office-Gram wiki!
