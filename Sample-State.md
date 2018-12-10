@@ -65,6 +65,26 @@
       user_id: 4
     }
   },
+  comments: {
+    1: {
+      id: 1,
+      image_id: 1,
+      user_id: 2,
+      body: "Awesome!"
+    },
+    2: {
+      id: 2,
+      image_id: 2,
+      user_id: 1,
+      body: "Greate!"
+    }, 
+    3: {
+      id: 3,
+      image_id: 1,
+      user_id: 4
+      body: "Nice!"
+    }
+  },
   ui: {
     modal: true/false
   },
