@@ -1,7 +1,7 @@
 Welcome to the Office-Gram wiki!
 
 # Office Gram Design Documents
-[OfficeGram Live](https://github.com/joshuachoi0508/Office-Gram/wiki/Home/_edit)
+[OfficeGram Live](https://github.com/joshuachoi0508/Office-Gram/wiki)
 * [MVP List](https://github.com/joshuachoi0508/Office-Gram/wiki/MVP-List)
 * [Schema](https://github.com/joshuachoi0508/Office-Gram/wiki/Schema)
 * [Sample State](https://github.com/joshuachoi0508/Office-Gram/wiki/Sample-State)
