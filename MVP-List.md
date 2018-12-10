@@ -18,6 +18,7 @@ Office gram is an Instagram-clone website. Users can register to share their pho
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+* CRUD feature
 ### **7. Follows**
 * Users can follow each other to get each others' newest photos on the feed
 * Adequate styling
