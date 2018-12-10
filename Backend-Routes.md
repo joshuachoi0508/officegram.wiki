@@ -17,3 +17,9 @@
 ### **`likes`**
 * `POST /api/photos/:photoId/likes` - likes a post
 * `DELETE /api/photos/:photoId/likes` - removes a like
+### **`comments`**
+* `POST /api/photos/:photoId/comments` - creates a comment
+* `DELETE /api/photos/:photoId/comments` - removes a comment
+### **`follow`**
+* `POST /api/users/:userId/follows` - follows a user
+* `DELETE /api/users/:userId/follows` - unfollows a user
