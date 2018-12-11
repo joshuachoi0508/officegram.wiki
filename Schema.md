@@ -36,8 +36,7 @@
 
 * user_id references user
 * image_id references image
-* index on user_id
-* index on image_id
+* index on [:user_id, :image_id] witu unique: true
 
 ### `comments`
 |**column Name**   |**data Type**   |**details**   |
