@@ -64,5 +64,5 @@
 
 * user_id references user
 * follower_id references user
-* index on [:user_id, :image_id] witu unique: true
+* index on [:user_id, :image_id] with unique: true
 
