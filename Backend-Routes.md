@@ -17,11 +17,11 @@
 * `PATCH /api/photos/:id` - edits a photo
 * `DELETE /api/photos/:id` - deletes a photo
 ### **`likes`**
-* `POST /api/photos/:photoId/likes` - likes a post
-* `DELETE /api/photos/:photoId/likes` - removes a like
+* `POST /api/photos/:photo_id/likes` - likes a post
+* `DELETE /api/photos/:photo_id/likes` - removes a like
 ### **`comments`**
-* `POST /api/photos/:photoId/comments` - creates a comment
-* `DELETE /api/photos/:photoId/comments` - removes a comment
+* `POST /api/photos/:photo_id/comments` - creates a comment
+* `DELETE /api/photos/:photo_id/comments` - removes a comment
 ### **`follow`**
-* `POST /api/users/:userId/follows` - follows a user
-* `DELETE /api/users/:userId/follows` - unfollows a user
+* `POST /api/users/:user_id/follows` - follows a user
+* `DELETE /api/users/:user_id/follows` - unfollows a user
