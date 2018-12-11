@@ -2,7 +2,7 @@
 * `GET /` - StaticPagesController#root
 ### API Endpoints
 ### **`users`**
-* `GET /api/users` - returns all users information
+* `GET /api/users` - returns all users information (for search feature)
 * `GET /api/users/:id` - returns a user information
 * `POST /api/users` - signs up a user
 * `PATCH /api/users` - edits a user information
