@@ -1,4 +1,4 @@
-Office gram is an Instagram-clone website. Users can register to share their photos, comment on others' photos, and follow others to get updates whenever they post new photos. 
+OfficeGram is an Instagram-clone website. Users can register to share their photos, comment on others' photos, and follow others to get updates whenever they post new photos. 
 
 ### **1. Hosting on Heroku (12/11)**
 ### **2. New account creation, login, and guest/demo login (12/11, 2 days)**
