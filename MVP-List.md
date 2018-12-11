@@ -4,7 +4,7 @@ OfficeGram is an Instagram-clone website. Users can register to share their phot
 ### **2. New account creation, login, and guest/demo login (12/11, 2 days)**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (posting photos, commenting, and liking)
 ### **3. Photos (12/13, 2 days)**
 * Users can post and view their own and other users' photos
 * Adequate styling
