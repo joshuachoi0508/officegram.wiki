@@ -1,7 +1,7 @@
 # Database Schema
 
 ### `Users`
-|**Column Name**   |**Data Type**   |**Details**   |
+|**column Name**   |**data Type**   |**details**   |
 |---|---|---|
 |id|integer   |not null, primary key    |
 |username   |string   |not null, unique, indexed   |
@@ -14,7 +14,7 @@
 * index on session_token, unique: true
 
 ### `Images`
-|**Column Name**   |**Data Type**   |**Details**   |
+|**column Name**   |**data Type**   |**details**   |
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |body   |text   |   |
@@ -26,7 +26,7 @@
 * index on user_id
 
 ### `Likes`
-|**Column Name**   |**Data Type**   |**Details**   |
+|**column Name**   |**data Type**   |**details**   |
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |image_id   |integer   |not null, indexed, foreign key   |
@@ -40,7 +40,7 @@
 * index on image_id
 
 ### `comments`
-|**Column Name**   |**Data Type**   |**Details**   |
+|**column Name**   |**data Type**   |**details**   |
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |body   |text   |not null   |
@@ -55,7 +55,7 @@
 * index on image_id
 
 ### `follows`
-|**Column Name**   |**Data Type**   |**Details**   |
+|**column Name**   |**data Type**   |**details**   |
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |user_id   |integer   |not null, indexed, foreign key   |
