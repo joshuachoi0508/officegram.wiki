@@ -16,7 +16,7 @@
       },
       3: {
         id: 3,
-        username: "JimHarper",
+        username: "JimHarpert",
         bio: "Dwight tried to kiss me",
         imgUrl: "https://sample.com"
       },
