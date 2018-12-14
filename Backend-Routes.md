@@ -13,7 +13,7 @@
 * `GET /api/photos` - returns all photos on a user's feed (photos posted by the people current user is following in chronological order)
 * `GET /api/users/:id/photos` - returns all photos on a user's profile
 * `GET /api/photos/:id` - returns a photo information
-* `POST /api/photos/:id` - posts a new photo
+* `POST /api/photos/` - posts a new photo
 * `PATCH /api/photos/:id` - edits a photo
 * `DELETE /api/photos/:id` - deletes a photo
 ### **`likes`**
